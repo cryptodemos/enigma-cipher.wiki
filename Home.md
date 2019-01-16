@@ -1,0 +1,1 @@
+This 3 rotor Enigma emulator/visualization was mainly implemented by Leelar Thaophialuang using codeskulptor, as part of his final year project under my (Anwitaman Datta's) supervision, with a few minor follow-up tweaks by myself. I use it in my lectures on Cryptography. Feel free to use it.
